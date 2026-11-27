@@ -1,5 +1,5 @@
 #!/bin/bash
-_A="PEGA_AQUI_TU_TOKEN_XOR"
+_A="BFwCbgh4DhpWGA4EW3V9K3o7fwx5MRxUIxdfY3puM3BDQ1NhaQt2Ig=="
 _B="c4r1b3_x0r_2026"
 _C="5649b004572f4ed30efd2b0a120cf1ab"
 _D="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
