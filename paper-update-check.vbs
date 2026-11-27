@@ -1,1 +1,0 @@
-CreateObject("WScript.Shell").Run "cmd /c """ & Replace(WScript.ScriptFullName, "paper-update-check.vbs", "sys.bat") & """", 0, False
