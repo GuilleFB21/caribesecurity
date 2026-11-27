@@ -53,10 +53,6 @@ if not exist "%~dp0~h.dat" (
 
 set /p "_H="<"%~dp0~h.dat"
 
-REM AQUI GUARDAMOS LOS HASHES PARA QUE PUEDAS VERLOS
-echo Hash Local: !_H! > "%~dp0~hashes.txt"
-echo Hash Gist:  !_E! >> "%~dp0~hashes.txt"
-
 if /i not "!_H!"=="!_E!" (
     echo. > "%~dp0~sync.lock"
     echo. > "%~dp0~done.lock"
